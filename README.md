@@ -1,0 +1,64 @@
+# Understanding Food Delivery Time
+
+## Project Overview
+This project focuses on analyzing and predicting food delivery time using data science and machine learning techniques.
+
+The goal is to understand the factors affecting delivery time and build predictive models that estimate delivery duration accurately.
+
+## Dataset
+- 45,584 records initially.
+- 20 original attributes.
+- 44 days of delivery data.
+- Target variable: `Delivery_Time` (minutes).
+- 45,493 valid records after data cleaning.
+
+## Project Workflow
+1. Data Cleaning and Preprocessing
+2. Exploratory Data Analysis (EDA)
+3. Feature Selection
+4. Principal Component Analysis (PCA)
+5. Model Training and Evaluation
+6. Hyperparameter Tuning
+7. Model Interpretation
+
+## Machine Learning Models
+The following models were evaluated:
+- Linear Regression
+- Decision Tree
+- Random Forest
+- XGBoost
+
+## Final Results
+
+| Model | Test MAE | Test RMSE | Test R² |
+|---|---:|---:|---:|
+| Random Forest | 3.188 | 4.038 | 0.816 |
+| XGBoost | 3.198 | 4.038 | 0.816 |
+
+XGBoost was selected based on its slightly better cross-validation MAE and significantly shorter tuning time.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- XGBoost
+- Jupyter Notebook
+
+## Evaluation Metrics
+- Mean Absolute Error (MAE)
+- Root Mean Squared Error (RMSE)
+- R² Score
+
+## Key Findings
+- Weather conditions and road traffic density were among the most influential features.
+- Using all selected features provided better predictive performance than using weather and traffic alone.
+- Group-based data splitting was used to prevent delivery-person overlap between training and testing sets.
+
+## Repository Contents
+- `Understanding_Food_Delivery_Time.ipynb`: Complete data analysis, preprocessing, model development, and evaluation.
+
+---
+**Project:** Understanding Food Delivery Time
