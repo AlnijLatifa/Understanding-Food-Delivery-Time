@@ -68,7 +68,7 @@ XGBoost was selected based on its slightly better cross-validation MAE and signi
 
  ## How to Run
 
-1. Clone this repository using `git clone YOUR_REPOSITORY_URL`.
+1. Clone this repository using `https://github.com/AlnijLatifa/Understanding-Food-Delivery-Time.git`.
 2. Navigate to the project folder using `cd understanding-food-delivery-time`.
 3. Install the required libraries using `pip install -r requirements.txt`.
 4. Download the dataset from [Kaggle](https://www.kaggle.com/datasets/harshadmane/delivery-dataset).
