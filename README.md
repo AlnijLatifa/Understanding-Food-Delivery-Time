@@ -6,11 +6,17 @@ This project focuses on analyzing and predicting food delivery time using data s
 The goal is to understand the factors affecting delivery time and build predictive models that estimate delivery duration accurately.
 
 ## Dataset
-- 45,584 records initially.
-- 20 original attributes.
-- 44 days of delivery data.
-- Target variable: `Delivery_Time` (minutes).
-- 45,493 valid records after data cleaning.
+
+The dataset used in this project was obtained from Kaggle.
+
+- **Source:** [Delivery Dataset – Kaggle](https://www.kaggle.com/datasets/harshadmane/delivery-dataset)
+- **Original Records:** 45,584
+- **Original Attributes:** 20
+- **Data Coverage:** 44 days
+- **Target Variable:** `Delivery_Time` (minutes)
+- **Records After Cleaning:** 45,493
+
+The dataset was cleaned and preprocessed before being used for exploratory data analysis and machine learning model development.
 
 ## Project Workflow
 1. Data Cleaning and Preprocessing
