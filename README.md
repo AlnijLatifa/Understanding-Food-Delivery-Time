@@ -1,5 +1,18 @@
 # Understanding Food Delivery Time
 
+## Table of Contents
+
+- [Project Overview](#project-overview)
+- [Dataset](#dataset)
+- [Project Workflow](#project-workflow)
+- [Machine Learning Models](#machine-learning-models)
+- [Final Results](#final-results)
+- [Technologies Used](#technologies-used)
+- [Evaluation Metrics](#evaluation-metrics)
+- [Key Findings](#key-findings)
+- [How to Run](#how-to-run)
+- [Repository Contents](#repository-contents)
+
 ## Project Overview
 This project focuses on analyzing and predicting food delivery time using data science and machine learning techniques.
 
